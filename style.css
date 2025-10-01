@@ -1,0 +1,133 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+:root {
+  --bg-color: #b12625;
+  --text-color: #ffffff;
+  --button-bg: #fdd835;
+  --button-hover: #e0ce2b;
+}
+
+.light-mode {
+  --bg-color: #b12625;
+  --text-color: #ffffff;
+  --button-bg: #fdd835;
+  --button-hover: #e0ce2b;
+}
+
+.dark-mode {
+  --bg-color: #121212;
+  --text-color: #ffffff;
+  --button-bg: #4444aa;    
+  --button-hover: #6666cc; 
+}
+/* :root {
+  --bg-color: #b12625;
+  --text-color: #ffffff;
+}
+
+.dark-mode {
+  --bg-color: #121212;
+  --text-color: #ffffff;
+} */
+
+main {
+  background-color: var(--bg-color);
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 1.2rem;
+  transition: background-color 0.4s ease;
+}
+
+.parent {
+  max-width: 900px;
+}
+
+.clear{
+    cursor: pointer;
+}
+
+#toggleMode{
+    padding: 1.5rem 1.5rem;
+    border-radius: 50%;
+    color: var(--text-color);
+    background-color: var(--button-bg);
+    border: none;
+    box-shadow: 6px 6px 0px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+}
+
+/* Hover effect */
+#toggleMode:hover {
+  background-color: var(--button-hover); 
+  box-shadow: 3px 3px 0px rgba(0, 0, 0, 0.4); 
+  transform: translateY(-3px); 
+}
+
+div {
+  font-size: 3rem;
+  color: var(--text-color);
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.timer {
+  font-size: 5.5rem;
+}
+
+.start {
+  background-color: var(--button-bg); 
+  color: white;
+  font-size: 1.5rem;
+  font-weight: bold;
+  border: none;
+  padding: 4rem 3rem;
+  border-radius: 4.5rem;
+  cursor: pointer;
+  box-shadow: 20px 15px 0px rgba(0, 0, 0, 0.3); 
+  transition: all 0.3s ease; 
+}
+
+/* Hover effect */
+.start:hover {
+  background-color: var(--button-hover); 
+  box-shadow: 10px 10px 0px rgba(0, 0, 0, 0.4); 
+  transform: translateY(-3px); 
+}
+
+@media (max-width: 600px) {
+  .parent {
+    max-width: 600px;
+  }
+
+  div{
+    font-size: 2rem;
+  }
+
+  .timer{
+    font-size: 3.5rem;
+  }
+
+  .start{
+    padding: 3rem 2rem;
+  }
+}
+
+@media (max-width: 320px) {
+  .start{
+    padding: 2rem 1rem;
+  }
+
+  .timer{
+    font-size: 2.5rem;
+  }
+}
+
+
